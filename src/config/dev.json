@@ -1,0 +1,10 @@
+{
+    "CacheSettings": {
+        "Url": "https://dev/cache",
+        "Timeout": 10
+    },
+    "StorageSettings": {
+        "Url": "https://dev/storage",
+        "Container": "dev"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "CacheSettings": {
+        "Url": "https://production/cache",
+        "Timeout": 10
+    },
+    "StorageSettings": {
+        "Url": "https://production/storage",
+        "Container": "production"
+    }
+}
